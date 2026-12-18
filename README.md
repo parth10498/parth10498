@@ -55,6 +55,10 @@ I'm a software engineer based in Gujarat, India, with 3+ years of professional e
 
 These public repositories include starter applications, personal projects and experiments. They complement my professional backend development experience.
 
+## Selected engineering work
+
+My repositories showcase hands-on backend development, cross-platform application engineering, and interactive data visualization. Production client systems described in my portfolio may be private and are not represented as open-source repositories.
+
 ## GitHub activity
 
 <p align="center">
